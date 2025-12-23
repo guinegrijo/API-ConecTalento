@@ -20,8 +20,8 @@ app.use("/docs", swaggerUi.serve, swaggerUi.setup(swaggerDocument));
 
 
 const options = {
-  key: fs.readFileSync('/etc/letsencrypt/live/api-conectalento.eastus2.cloudapp.azure.com/privkey.pem'),
-  cert: fs.readFileSync('/etc/letsencrypt/live/api-conectalento.eastus2.cloudapp.azure.com/fullchain.pem')
+  key: fs.readFileSync('/etc/letsencrypt/live/api-conectalento.canadacentral.cloudapp.azure.com/privkey.pem'),
+  cert: fs.readFileSync('/etc/letsencrypt/live/api-conectalento.canadacentral.cloudapp.azure.com/fullchain.pem')
 };
 
 https.createServer(options, app).listen(5000, () => {
